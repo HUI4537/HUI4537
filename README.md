@@ -16,4 +16,4 @@
 
 
 [![Solved.ac
-프로필](https://mazassumnida.wtf/api/v2/generate_badge?handle=hui)](https://solved.ac/hui)
+프로필](https://mazassumnida.wtf/api/v2/generate_badge?handle=hui_)](https://solved.ac/hui_)
