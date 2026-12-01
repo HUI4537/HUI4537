@@ -15,5 +15,5 @@
 
 
 
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=hui)](https://solved.ac/u/hui_) 
-
+[![Solved.ac
+프로필](https://mazassumnida.wtf/api/v2/generate_badge?handle=hui)](https://solved.ac/hui)
